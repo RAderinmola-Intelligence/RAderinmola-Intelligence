@@ -11,7 +11,11 @@ Analytics and strategy professional working on **early-warning analytics for fin
 - Data analytics and BI: Python, SQL, Power BI
 
 ## Selected work
-**[ifrmef-backtest](https://github.com/RAderinmola-Intelligence/ifrmef-backtest)**: reproducible back-test of whether consumer sentiment improves early warning of financial stress, using public data. First test found no evidence of improvement; a follow-up is pre-registered in the repository.
+- **[ifrmef-backtest](https://github.com/RAderinmola-Intelligence/ifrmef-backtest)**: reproducible back-tests of whether public indicators improve early warning of U.S. financial stress and unemployment. The four Phase 1 stages were pre-registered. No indicator has yet passed its registered test:
+  - Consumer sentiment: no improvement
+  - Excess bond premium, for financial stress: inconclusive
+  - Excess bond premium, for unemployment: inconclusive, with about 97% of the apparent gain falling in 2020 and 2021
+  - Bank loan growth, for unemployment: not supported
 - **Reading notes on Fed, FSOC and IMF financial-stability reports**: planned
 
 ## Writing and research
