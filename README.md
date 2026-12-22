@@ -19,7 +19,7 @@ Analytics and strategy professional working on **early-warning analytics for fin
 - **Reading notes on Fed, FSOC and IMF financial-stability reports**: planned
 
 ## Writing and research
- BusinessDay: [As Financial Risks Evolve, Aderinmola Pushes for Behaviour-Based Oversight](https://businessday.ng/life/article/as-financial-risks-evolve-aderinmola-pushes-for-behaviour-based-oversight/)
+- BusinessDay: [As Financial Risks Evolve, Aderinmola Pushes for Behaviour-Based Oversight](https://businessday.ng/life/article/as-financial-risks-evolve-aderinmola-pushes-for-behaviour-based-oversight/)
 - [ResearchGate](https://www.researchgate.net/profile/Robert-Aderinmola)
 
 ## Connect
