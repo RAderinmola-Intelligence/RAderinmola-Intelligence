@@ -24,4 +24,4 @@ Analytics and strategy professional working on **early-warning analytics for fin
 
 ## Connect
 - Website: [royaderinmola.netlify.app](https://royaderinmola.netlify.app/)
-- LinkedIn: [https://www.linkedin.com/in/roy-aderinmola-1aa27944/]
+- LinkedIn: [roy-aderinmola](https://www.linkedin.com/in/roy-aderinmola-1aa27944/)
